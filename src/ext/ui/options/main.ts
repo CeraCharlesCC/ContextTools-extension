@@ -229,5 +229,5 @@ void loadSettings();
 void loadToken();
 
 const manifest = chrome.runtime.getManifest();
-versionEl.textContent = manifest.version || '0.1.0';
+versionEl.textContent = manifest.version || 'Unknown';
 browserTypeEl.textContent = navigator.userAgent.includes('Firefox') ? 'Firefox' : 'Chrome/Chromium';

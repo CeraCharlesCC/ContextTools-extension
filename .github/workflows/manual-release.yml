@@ -68,6 +68,11 @@ jobs:
             TAG="v$VERSION"
           fi
 
+          if [ "$TAG" != "v$VERSION" ]; then
+            echo "::error::Release tag '$TAG' must match package.json version '$VERSION' (expected 'v$VERSION')."
+            exit 1
+          fi
+
           if [ -n "$NAME_INPUT" ]; then
             RELEASE_NAME="$NAME_INPUT"
           else

@@ -54,7 +54,8 @@ Then load `dist-chrome/` or `dist-firefox/` into your browser using the same ste
 |---|---|
 | `npm run dev` | Watch background, UI, and content scripts for Chrome |
 | `npm run dev:firefox` | Watch background, UI, and content scripts for Firefox |
-| `npm run sync:versions` | Sync `package.json` version → manifests & lockfile |
+| `npm run sync:versions` | Sync `package.json` version → browser manifests & lockfile |
+| `npm run sync:versions:check` | Verify package, lockfile, and browser manifest versions match |
 | `npm run lint` | Run ESLint |
 | `npm run typecheck` | Run TypeScript type checking |
 
